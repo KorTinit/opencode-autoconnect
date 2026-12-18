@@ -1,0 +1,10 @@
+{
+  "name": "opencode-autoconnect",
+  "version": "0.3.3",
+  "license": "MIT",
+  "repository": "github:KorTinit/opencode-autoconnect",
+  "description": "OpenCode Desktop: manage multiple servers and switch between trusted HTTPS routes.",
+  "exports": { "./gui-experimental": "./gui/plugin.toml" },
+  "files": ["gui"],
+  "scripts": { "test": "node test.cjs" }
+}

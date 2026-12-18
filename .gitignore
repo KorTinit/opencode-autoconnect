@@ -1,0 +1,4 @@
+*.exe
+*.tgz
+*.zip
+node_modules/

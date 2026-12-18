@@ -1,0 +1,12 @@
+id = "opencode-autoconnect"
+name = "AutoConnect"
+version = "0.3.3"
+contract = "1.22"
+entry = "init.js"
+app = "app.js"
+description = "Manage servers and switch between trusted HTTPS routes from the title bar."
+capabilities = ["servers", "network", "secrets"]
+
+[[stores]]
+name = "profiles"
+scope = "global"
