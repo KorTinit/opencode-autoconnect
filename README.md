@@ -2,11 +2,25 @@
 
 [Download for Windows](https://github.com/KorTinit/opencode-autoconnect/releases/latest/download/AutoConnect-Setup.exe) · [Releases and checksums](https://github.com/KorTinit/opencode-autoconnect/releases) · [На русском](README.ru.md)
 
-Use one OpenCode server at home and on the go. AutoConnect keeps the same chat open when you switch between trusted HTTPS addresses for that server. Click the latency indicator to choose a route, or let the plugin pick the fastest one. You can manage several independent servers.
+**One OpenCode server, several ways to reach it.** AutoConnect automatically switches between your local network and remote HTTPS addresses while keeping your current chat open.
 
 ![Route menu in dark and light themes with example timings](preview-0.3.3.png)
 
 Community GUI plugin for OpenCode Desktop 2.6.4 (experimental plugin API 1.22). English and Russian UI. [MIT license](LICENSE).
+
+## When it helps
+
+**You take your laptop out of the house.** At home, your laptop connects directly to your server over the LAN (5 ms). At the office, the LAN address is unreachable, so AutoConnect switches to an internet route (65 ms). Back home, it can switch back once the faster route wins two checks and the server has finished replying.
+
+**You have two ways to reach the same server remotely.** If your primary tunnel goes down, AutoConnect switches to a working backup, such as a second tunnel or a reverse proxy. It uses HTTPS addresses you have already set up. You can keep working in the same chat.
+
+```text
+                   ┌── Home LAN ─────────┐
+OpenCode Desktop ──┼── Primary tunnel ───┼── One OpenCode server
+                   └── Backup tunnel ────┘
+```
+
+Add the server once, then use **+** on its card to add up to eight routes in total. Click the latency indicator to choose one manually. Turn off **Switch to fastest route** to keep your choice until the route fails. If you run another independent server, give it its own profile.
 
 ## Windows
 

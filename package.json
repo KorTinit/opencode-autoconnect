@@ -3,7 +3,7 @@
   "version": "0.3.3",
   "license": "MIT",
   "repository": "github:KorTinit/opencode-autoconnect",
-  "description": "OpenCode Desktop: manage multiple servers and switch between trusted HTTPS routes.",
+  "description": "OpenCode Desktop switches automatically between LAN and remote HTTPS routes to the same server without leaving your chat.",
   "exports": { "./gui-experimental": "./gui/plugin.toml" },
   "files": ["gui"],
   "scripts": { "test": "node test.cjs" }
